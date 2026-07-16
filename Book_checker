@@ -1,0 +1,12 @@
+class Book:
+    def init(self,title,author,pages):
+        self.title = title
+        self.author = author
+        self.pages = pages
+
+    def introduce(self):
+        txt = f"the book is {self.title} , the author is {self.author} and  how much  pages are {self.pages}"
+        return txt
+
+p1 = Book("Arkacayin","Gexam",67)
+print(p1.introduce())
